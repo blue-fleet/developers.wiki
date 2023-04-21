@@ -1,5 +1,3 @@
-# Bem vindo à Blue Fleet!
-
 Trabalhe de forma integrada a plataforma da Blue Fleet.
 
 A Blue Fleet é uma solução de Gestão de Frotas para locadoras de veículos baseada em nuvem. Saiba mais em https://www.bluefleet.com.br
