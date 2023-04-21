@@ -6,7 +6,7 @@ Aqui você encontrará a documentação completa para trabalhar de forma integra
 
 Essa documentação é dividida em 3 partes:
 
-1. API REST é a forma de realizar a integração ativamente entre a sua aplicação e a Blue Fleet. Através da API REST é possível, por exemplo, criar clientes, contratos, consultar informações específicas e etc.
+1. [[API REST|lala]] é a forma de realizar a integração ativamente entre a sua aplicação e a Blue Fleet. Através da API REST é possível, por exemplo, criar clientes, contratos, consultar informações específicas e etc.
 
 2. Webhooks são notificações dos eventos ocorridos na Blue Fleet para sua aplicação. Quando um evento ocorre, a Blue Fleet notifica sua aplicação imediatamente, através de uma requisição HTTP POST para uma URL previamente cadastrada.
 
